@@ -1,71 +1,71 @@
 {
- "fetched_at": "2026-11-03T17:04:49+00:00",
+ "fetched_at": "2026-12-04T06:58:49+00:00",
  "sources": {
   "ok": {
    "layer": "Abandoned wells \u00b7 Oklahoma",
    "group": "registry",
    "url": "https://www.oklahoma.gov/content/dam/ok/en/occ/documents/og/ogdatafiles/rbdms-wells.csv",
-   "sha256": "88eb644c5748df1f7cb83ef9805b900ca65eb936fe56e99e1fe6d4ae41d212f6",
-   "bytes": 127028540,
-   "retrieved": "2026-11-03T17:04:49+00:00",
-   "http_last_modified": "Tue, 03 Nov 2026 10:30:10 GMT",
-   "http_etag": "\"7924d3c-65f5cbf37d080\""
+   "sha256": "2892adac7c2162adadb6e43c2b30476c08bff7cbf52eb5b3fdae24690591ea4c",
+   "bytes": 127112269,
+   "retrieved": "2026-12-04T06:58:49+00:00",
+   "http_last_modified": "Thu, 03 Dec 2026 10:30:09 GMT",
+   "http_etag": "\"793944d-661b83e65ce40\""
   },
   "ks": {
    "layer": "Abandoned wells \u00b7 Kansas",
    "group": "registry",
    "url": "https://www.kgs.ku.edu/PRS/Ora_Archive/ks_wells.zip",
-   "sha256": "7d6f2148c08d88a840390bf832bd9d22ea43e3a48a00e7fa2bfef31991db3dab",
-   "bytes": 44028388,
-   "retrieved": "2026-11-03T17:04:49+00:00",
-   "http_last_modified": "Fri, 09 Oct 2026 19:59:14 GMT",
+   "sha256": "c83f4415e77ba78e0380d805fa8122b3d344372aad4d02a88e9423b5485c1327",
+   "bytes": 51132106,
+   "retrieved": "2026-12-04T06:58:49+00:00",
+   "http_last_modified": "Fri, 13 Nov 2026 22:35:56 GMT",
    "http_etag": null
   },
   "ca": {
    "layer": "Abandoned wells \u00b7 California",
    "group": "registry",
    "url": "https://gis.conservation.ca.gov/server/rest/services/WellSTAR/Wells/MapServer/0",
-   "sha256": "66b6b3b24246e219cf533e798eb441ab6cb27505411fba2327670a61a74216fc",
-   "bytes": 4729593,
-   "retrieved": "2026-11-03T17:04:49+00:00",
-   "records": 177198
+   "sha256": "6150354df36d9070ac7ec88dfbfb41fe6a16f5a70e90cf394c4daa42d378299b",
+   "bytes": 4737406,
+   "retrieved": "2026-12-04T06:58:49+00:00",
+   "records": 177455
   },
   "ny": {
    "layer": "Abandoned wells \u00b7 New York",
    "group": "registry",
    "url": "https://data.ny.gov/api/views/szye-wmt3/rows.csv?accessType=DOWNLOAD",
-   "sha256": "e7c0cacd18a0c54b71f665f3f728025a609c689a802c07be93a7dfe3db02df5d",
-   "bytes": 4374838,
-   "retrieved": "2026-11-03T17:04:49+00:00",
-   "http_last_modified": "Tue, 03 Nov 2026 10:16:04 GMT",
-   "http_etag": "\"Zm94dHJvdC4zMjg2NV8yOTlfMTU3NjlNREFQWF9EdG5oQ2ZJSnJkMzZBV3VxNTNrMDA---gzipL97N7c7sutjr_dckZJ0M2bmez3w--gzip--gzip\""
+   "sha256": "93da3a18735406872feb97829800d6bc3192b46a8843c405daed4902883faeb7",
+   "bytes": 4377492,
+   "retrieved": "2026-12-04T06:58:49+00:00",
+   "http_last_modified": "Thu, 03 Dec 2026 10:11:40 GMT",
+   "http_etag": "\"Zm94dHJvdC4zMjg2NV8yOTlfMTU5MjNNREFQWF9EdG5oQ2ZJSnJkMzZBV3VxNTNrMDA---gzipL97N7c7sutjr_dckZJ0M2bmez3w--gzip--gzip\""
   },
   "co": {
    "layer": "Abandoned wells \u00b7 Colorado",
    "group": "registry",
    "url": "https://ecmc.state.co.us/documents/data/downloads/gis/WELLS_SHP.ZIP",
-   "sha256": "0d73e6e76bb262efab5c27fa59bc40db5ee78ad38cce05a4d0597759c90329ea",
-   "bytes": 15766288,
-   "retrieved": "2026-11-03T17:04:49+00:00",
-   "http_last_modified": "Mon, 02 Nov 2026 14:36:32 GMT",
-   "http_etag": "\"c72c188ed76add1:0\""
+   "sha256": "a863f8361ab1ebe8b7326b80da8773f090db9f1d2c36ba7a5224791c97727016",
+   "bytes": 15772282,
+   "retrieved": "2026-12-04T06:58:49+00:00",
+   "http_last_modified": "Thu, 03 Dec 2026 14:30:37 GMT",
+   "http_etag": "\"a75680dd3283dd1:0\""
   },
   "nd": {
    "layer": "Abandoned wells \u00b7 North Dakota",
    "group": "registry",
    "url": "https://gis.dmr.nd.gov/downloads/oilgas/shapefile/OGD_Wells.zip",
-   "sha256": "6eacde915888468347e092951d263c694aefb60f47c80a7aab56c934fd3c7590",
-   "bytes": 3700930,
-   "retrieved": "2026-11-03T17:04:49+00:00",
-   "http_last_modified": "Tue, 03 Nov 2026 09:13:11 GMT",
-   "http_etag": "\"7789d78c736bdd1:0\""
+   "sha256": "b5d59f12f230ba89f4b4a5107d855ff5883e8f3dcb93b90a82b1decc37f73cdf",
+   "bytes": 3708216,
+   "retrieved": "2026-12-04T06:58:49+00:00",
+   "http_last_modified": "Thu, 03 Dec 2026 09:00:58 GMT",
+   "http_etag": "\"611917d0483dd1:0\""
   },
   "dow": {
    "layer": "Documented orphaned wells (26 states)",
    "group": "static",
    "url": "https://doi.org/10.5066/P91PJETI",
-   "page_sha256": "50a78a71f203956e10bb4bce4920183d5e5fc884f39146948d3a878cfa476bfb",
-   "checked": "2026-11-03T17:04:49+00:00",
+   "page_sha256": "ab5220f5a2b2064f74960778a37f1779b824515e72864705777135f284c0998d",
+   "checked": "2026-12-04T06:58:49+00:00",
    "vendored": "data/static/dow_2022_wells.csv.gz"
   },
   "bht": {
@@ -176,21 +176,20 @@
    "layer": "Treasury energy-community data page (watched for new files)",
    "group": "watch",
    "url": "https://home.treasury.gov/policy-issues/tax-policy/data-transparency/all-treasury-generated-energy-communities-data-sets",
-   "page_sha256": "241103bc2c8d16aa7176c94ec5a48962654ee086103cfcd1b6f90a45044f0aca",
-   "checked": "2026-11-03T17:04:49+00:00"
+   "page_sha256": "1835dadc593d385a4dd9c1e807474c90d0a95ace13b71fbccfc9a40098243a96",
+   "checked": "2026-12-04T06:58:49+00:00"
   }
  },
  "report": {
   "changed": [
    "ok",
+   "ks",
    "ca",
    "ny",
    "co",
    "nd"
   ],
-  "unchanged": [
-   "ks"
-  ],
+  "unchanged": [],
   "failed": [],
   "stale": [],
   "pin_mismatch": [],
